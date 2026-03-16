@@ -5,12 +5,6 @@
 ```bash
 docker compose up -d
 ```
-
-## Prerequisites
-- Docker
-- [Goose](https://github.com/pressly/goose)
-- [SQLC](https://docs.sqlc.dev/en/latest/)
-
 ## Running the API
 
 ```bash
